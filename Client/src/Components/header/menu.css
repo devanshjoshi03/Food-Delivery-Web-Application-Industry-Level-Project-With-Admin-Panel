@@ -1,0 +1,13 @@
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    margin: 20px 0px ;
+    overflow-x: scroll;
+}
+.menu::-webkit-scrollbar
+{
+display: none;
+}

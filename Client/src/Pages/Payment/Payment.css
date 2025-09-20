@@ -1,0 +1,146 @@
+.payment-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+.payment-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.payment-card h2 {
+  color: #000;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.order-summary {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.order-summary h3 {
+  color: #000;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.summary-item.total {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+  font-weight: bold;
+  color: #000;
+  font-size: 18px;
+}
+
+.payment-methods {
+  margin-bottom: 25px;
+}
+
+.payment-methods h3 {
+  color: #000;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option:hover {
+  border-color: #4a6bff;
+  background-color: #f8f9fa;
+}
+
+.payment-option input[type="radio"] {
+  margin-right: 10px;
+}
+
+.payment-option label {
+  font-size: 16px;
+  color: #000;
+  cursor: pointer;
+}
+
+.payment-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.back-button, .pay-button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button {
+  background-color: #f8f9fa;
+  color: #000;
+  border: 1px solid #ddd;
+}
+
+.back-button:hover {
+  background-color: #e9ecef;
+}
+
+.pay-button {
+  background-color: #4a6bff;
+  color: white;
+}
+
+.pay-button:hover {
+  background-color: #3a5bef;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 107, 255, 0.3);
+}
+
+.error-message {
+  color: #000 !important;
+  background-color: #fff3f3 !important;
+  border: 1px solid #ffcdd2 !important;
+}
+
+@media (max-width: 480px) {
+  .payment-card {
+    padding: 20px;
+  }
+  
+  .payment-actions {
+    flex-direction: column;
+  }
+  
+  .back-button, .pay-button {
+    width: 100%;
+  }
+} 
